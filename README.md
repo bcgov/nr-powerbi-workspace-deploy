@@ -1,3 +1,7 @@
+[![Lifecycle:Retired](https://img.shields.io/badge/Lifecycle-Retired-d45500)](https://github.com/bcgov/repomountie/blob/master/doc/lifecycle-badges.md)
+
+> **Archived:** NR PowerBI workspace deploy is retired.
+
 # nr-power-bi-workspace-deploy
 This repository automates publishing Power BI .pbix files to the NRS Analytics Power BI workspaces, using GitHub actions.
 
